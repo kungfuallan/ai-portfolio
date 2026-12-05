@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About — Allan Kuznetsov</title>
+<meta name="description" content="About Allan Kuznetsov, an IT student at Tallinn University of Technology focused on networks, Linux, and clear technical interfaces.">
+<meta name="theme-color" content="#07060c">
+<meta name="author" content="Allan Kuznetsov">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Outfit:wght@300;400;500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="progress" id="scrollProgress" aria-hidden="true"></div>
+
+<header class="site-header" id="siteHeader">
+  <div class="site-header__bar">
+    <div class="container site-header__inner">
+      <a class="logo" href="index.html" aria-label="Allan Kuznetsov, home">
+        <span class="logo__mark" aria-hidden="true">AK</span>
+        <span class="logo__name">Allan Kuznetsov</span>
+      </a>
+      <nav class="nav" id="siteNav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="about.html" class="is-active" aria-current="page">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+        <a class="nav__cta btn btn--small" href="contact.html">Let's talk</a>
+      </nav>
+      <p class="clock" id="localClock">Tallinn --:--:--</p>
+      <a class="btn btn--small header__cta" href="contact.html">Let's talk</a>
+      <button class="burger" id="headerBurger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="siteNav"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="content">
+  <section class="page-hero container">
+    <p class="eyebrow reveal">About</p>
+    <h1 class="reveal">Studying how systems actually connect.</h1>
+    <p class="lede reveal">I am Allan Kuznetsov, an IT student at Tallinn University of Technology. I like the moment a diagram, a service, and a page all describe the same thing.</p>
+  </section>
+
+  <section class="section container">
+    <div class="split">
+      <div class="stack reveal">
+        <p class="prose">Most of my practice happens in a small lab: a few virtual machines, a segmented network, and notes I can reread a month later. Lectures give me the vocabulary. The lab is where I find out whether I understood it.</p>
+        <p class="prose">I care about paths. If I cannot say which interface a packet uses, which service answered, and where that status is written down, I treat the change as unfinished.</p>
+        <p class="prose">This site is part of that habit. It is static HTML, CSS, and JavaScript — the same constraint I want in the tools I build: understandable without a framework in the way.</p>
+        <div class="hero-actions">
+          <a class="btn" href="projects.html">See the projects</a>
+          <a class="btn btn--ghost" href="contact.html">Contact</a>
+        </div>
+      </div>
+      <div class="portrait reveal" role="img" aria-label="Monogram AK">AK</div>
+    </div>
+  </section>
+
+  <section class="section container" id="education">
+    <div class="split split--top">
+      <div class="section__head reveal">
+        <p class="eyebrow">Studies</p>
+        <h2>TalTech, in Tallinn</h2>
+        <p class="lede">School of Information Technologies. I am still in the degree, so this page is a working notebook rather than a finished résumé.</p>
+      </div>
+      <div class="timeline reveal">
+        <article>
+          <p class="eyebrow">Present</p>
+          <h3>Bachelor studies in IT</h3>
+          <p class="muted">Tallinn University of Technology. Coursework and labs around programming, operating systems, and computer networks.</p>
+        </article>
+        <article>
+          <p class="eyebrow">Alongside lectures</p>
+          <h3>Home lab and write-ups</h3>
+          <p class="muted">I rebuild small environments, keep addressing plans, and check that a service still answers after a change.</p>
+        </article>
+        <article>
+          <p class="eyebrow">Next</p>
+          <h3>Deeper routing and automation</h3>
+          <p class="muted">I want cleaner diagrams, safer repeatable setup, and projects I can hand to another student without a verbal tour.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section container" id="skills">
+    <div class="section__head reveal">
+      <p class="eyebrow">Skills</p>
+      <h2>A self-check, not a certificate</h2>
+      <p class="lede">These levels are how confident I feel explaining the topic and repeating it in a lab. They move as the coursework does.</p>
+    </div>
+    <div class="stack reveal">
+      <div class="skill">
+        <div class="skill__top"><span>Computer networks</span><span>76%</span></div>
+        <div class="skill__track"><span class="skill__fill" style="--level:76%"></span></div>
+      </div>
+      <div class="skill">
+        <div class="skill__top"><span>Linux administration</span><span>72%</span></div>
+        <div class="skill__track"><span class="skill__fill" style="--level:72%"></span></div>
+      </div>
+      <div class="skill">
+        <div class="skill__top"><span>HTML, CSS, and JavaScript</span><span>80%</span></div>
+        <div class="skill__track"><span class="skill__fill" style="--level:80%"></span></div>
+      </div>
+      <div class="skill">
+        <div class="skill__top"><span>Python</span><span>68%</span></div>
+        <div class="skill__track"><span class="skill__fill" style="--level:68%"></span></div>
+      </div>
+      <div class="skill">
+        <div class="skill__top"><span>Git and documentation</span><span>70%</span></div>
+        <div class="skill__track"><span class="skill__fill" style="--level:70%"></span></div>
+      </div>
+      <div class="skill">
+        <div class="skill__top"><span>Service monitoring</span><span>64%</span></div>
+        <div class="skill__track"><span class="skill__fill" style="--level:64%"></span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section container" id="tools">
+    <div class="section__head reveal">
+      <p class="eyebrow">Tools</p>
+      <h2>What is open while I work</h2>
+    </div>
+    <div class="tool-grid">
+      <article class="tool reveal"><strong>Linux</strong><span>Servers and shells</span></article>
+      <article class="tool reveal"><strong>Git</strong><span>History I can read</span></article>
+      <article class="tool reveal"><strong>Python</strong><span>Small utilities</span></article>
+      <article class="tool reveal"><strong>Docker</strong><span>Repeatable services</span></article>
+      <article class="tool reveal"><strong>Nginx</strong><span>Reverse proxy</span></article>
+      <article class="tool reveal"><strong>Wireshark</strong><span>Lab captures</span></article>
+      <article class="tool reveal"><strong>VS Code</strong><span>Notes and code</span></article>
+      <article class="tool reveal"><strong>Bash</strong><span>Everyday setup</span></article>
+    </div>
+  </section>
+
+  <section class="section container">
+    <div class="split split--top">
+      <div class="reveal">
+        <p class="eyebrow">Approach</p>
+        <h2>Three rules I keep</h2>
+      </div>
+      <ul class="list reveal">
+        <li>Draw the network before changing it, including addresses and which path is supposed to work.</li>
+        <li>Prefer a small change I can undo over a clever one I cannot explain.</li>
+        <li>Make status visible. If a service is down, a person should be able to see that without guessing.</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer__grid">
+    <div>
+      <a class="logo" href="index.html"><span class="logo__mark" aria-hidden="true">AK</span><span class="logo__name">Allan Kuznetsov</span></a>
+      <p class="muted" style="margin-top:0.8rem">IT student at Tallinn University of Technology. Networks, Linux, and practical web tools.</p>
+    </div>
+    <div>
+      <h2 class="footer__title">Explore</h2>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div>
+      <h2 class="footer__title">On this site</h2>
+      <a href="about.html#education">Studies</a>
+      <a href="about.html#skills">Skills</a>
+      <a href="projects.html">Lab projects</a>
+      <a href="contact.html#form">Write a note</a>
+    </div>
+    <div>
+      <h2 class="footer__title">Place</h2>
+      <p>Tallinn, Estonia</p>
+      <p><a href="https://taltech.ee/en" target="_blank" rel="noopener noreferrer">TalTech</a></p>
+      <p>© <span id="year">2026</span> Allan Kuznetsov</p>
+    </div>
+  </div>
+  <div class="container footer__base">
+    <p>Design rebuilt from the <a href="https://templatemo.com/tm-619-axis-industrial" target="_blank" rel="noopener noreferrer">TemplateMo Axis Industrial</a> template into this personal portfolio.</p>
+  </div>
+</footer>
+
+<button class="back-top" id="backToTop" type="button">Top</button>
+<script src="scripts/main.js"></script>
+<script src="scripts/about.js"></script>
+</body>
+</html>

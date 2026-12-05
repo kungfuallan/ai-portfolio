@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Allan Kuznetsov — IT Portfolio</title>
+<meta name="description" content="Allan Kuznetsov is an IT student at Tallinn University of Technology. Portfolio of network labs, Linux systems, and small web tools.">
+<meta name="theme-color" content="#07060c">
+<meta name="author" content="Allan Kuznetsov">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Outfit:wght@300;400;500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="progress" id="scrollProgress" aria-hidden="true"></div>
+
+<header class="site-header" id="siteHeader">
+  <div class="site-header__bar">
+    <div class="container site-header__inner">
+      <a class="logo" href="index.html" aria-label="Allan Kuznetsov, home">
+        <span class="logo__mark" aria-hidden="true">AK</span>
+        <span class="logo__name">Allan Kuznetsov</span>
+      </a>
+      <nav class="nav" id="siteNav" aria-label="Primary">
+        <a href="index.html" class="is-active" aria-current="page">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+        <a class="nav__cta btn btn--small" href="contact.html">Let's talk</a>
+      </nav>
+      <p class="clock" id="localClock">Tallinn --:--:--</p>
+      <a class="btn btn--small header__cta" href="contact.html">Let's talk</a>
+      <button class="burger" id="headerBurger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="siteNav"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="content">
+  <section class="hero container">
+    <div class="stack">
+      <p class="pill reveal"><span class="pulse" aria-hidden="true"></span> IT student at TalTech</p>
+      <h1 class="reveal">Allan<br><span class="grad">Kuznetsov</span></h1>
+      <p class="lede reveal">I study how networks, Linux services, and small interfaces fit together — then I write down what I learned so the next change is easier to trust.</p>
+      <p class="hero__kicker reveal" aria-hidden="true">Now: <span id="rotateWord">computer networks</span></p>
+      <div class="hero-actions reveal">
+        <a class="btn" href="projects.html">View projects</a>
+        <a class="btn btn--ghost" href="about.html">About me</a>
+      </div>
+      <dl class="stats reveal">
+        <div><dt>University</dt><dd>TalTech</dd></div>
+        <div><dt>School</dt><dd>Information Technologies</dd></div>
+        <div><dt>City</dt><dd>Tallinn</dd></div>
+      </dl>
+    </div>
+    <div class="hero__visual reveal">
+      <svg class="hero__fallback" viewBox="0 0 400 320" aria-hidden="true">
+        <g fill="none" stroke="#c4b5fd" stroke-width="1.2">
+          <path d="M40 250 L120 80 L210 190 L300 60 L360 210"/>
+          <path d="M120 80 L200 70 L300 60" opacity="0.5"/>
+          <path d="M40 250 L160 240 L300 220 L360 210" opacity="0.45"/>
+        </g>
+        <g fill="#f5f3ff">
+          <circle cx="40" cy="250" r="5"/>
+          <circle cx="120" cy="80" r="6"/>
+          <circle cx="210" cy="190" r="5"/>
+          <circle cx="300" cy="60" r="6"/>
+          <circle cx="360" cy="210" r="5"/>
+          <circle cx="160" cy="240" r="4"/>
+        </g>
+      </svg>
+      <canvas id="netCanvas" aria-hidden="true"></canvas>
+      <div class="hero__badge">
+        <strong>School of Information Technologies</strong>
+        <span>Tallinn University of Technology</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>TCP/IP</span><span>Linux</span><span>Python</span><span>Docker</span><span>Nginx</span><span>Git</span><span>DNS</span><span>VLANs</span><span>Bash</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Routing</span><span>Monitoring</span>
+      <span>TCP/IP</span><span>Linux</span><span>Python</span><span>Docker</span><span>Nginx</span><span>Git</span><span>DNS</span><span>VLANs</span><span>Bash</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Routing</span><span>Monitoring</span>
+    </div>
+  </div>
+
+  <section class="section container" id="focus">
+    <div class="section__head reveal">
+      <p class="eyebrow">Focus</p>
+      <h2>What I spend time on</h2>
+      <p class="lede">Three threads run through the labs and the pages on this site.</p>
+    </div>
+    <div class="focus-grid">
+      <article class="card reveal">
+        <p class="num">01</p>
+        <h3>Network foundations</h3>
+        <p>Addressing, VLANs, routing, and DNS, practiced in a lab I can redraw from memory.</p>
+      </article>
+      <article class="card reveal">
+        <p class="num">02</p>
+        <h3>Reliable systems</h3>
+        <p>Linux services, containers, and simple monitoring so I notice when something stops answering.</p>
+      </article>
+      <article class="card reveal">
+        <p class="num">03</p>
+        <h3>Clear interfaces</h3>
+        <p>Small web pages and scripts that make technical information easier to read and share.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section container" id="work">
+    <div class="section__head reveal">
+      <p class="eyebrow">Selected work</p>
+      <h2>Recent lab projects</h2>
+      <p class="lede">Documented exercises from study and a home lab. Each one is small enough to explain end to end.</p>
+    </div>
+    <div class="work-grid">
+      <article class="card work-card reveal">
+        <p class="num">Networks</p>
+        <h3>Segmented lab network</h3>
+        <p>VLANs for users, servers, and management, with a written map of what is allowed to talk.</p>
+        <a class="text-link" href="projects.html#segmented-lab">Open project</a>
+      </article>
+      <article class="card work-card reveal">
+        <p class="num">Systems</p>
+        <h3>Homelab observability</h3>
+        <p>Ubuntu, Docker, and Nginx in front of a status page for the machines I actually run.</p>
+        <a class="text-link" href="projects.html#homelab">Open project</a>
+      </article>
+      <article class="card work-card reveal">
+        <p class="num">Web</p>
+        <h3>Topology sketch</h3>
+        <p>A browser tool for dropping routers and switches on a canvas and keeping the links visible.</p>
+        <a class="text-link" href="projects.html#topology-sketch">Open project</a>
+      </article>
+    </div>
+    <p class="reveal" style="margin-top:1.2rem"><a class="btn btn--ghost" href="projects.html">See all projects</a></p>
+  </section>
+
+  <section class="section container" id="skills">
+    <div class="section__head reveal">
+      <p class="eyebrow">Toolbox</p>
+      <h2>Technologies I practice</h2>
+    </div>
+    <ul class="chip-list reveal">
+      <li><a class="chip" href="about.html#skills">TCP/IP</a></li>
+      <li><a class="chip" href="about.html#skills">VLANs</a></li>
+      <li><a class="chip" href="about.html#skills">Linux</a></li>
+      <li><a class="chip" href="about.html#skills">Python</a></li>
+      <li><a class="chip" href="about.html#skills">Docker</a></li>
+      <li><a class="chip" href="about.html#skills">Nginx</a></li>
+      <li><a class="chip" href="about.html#skills">Git</a></li>
+      <li><a class="chip" href="about.html#skills">Bash</a></li>
+      <li><a class="chip" href="about.html#skills">HTML, CSS, JS</a></li>
+      <li><a class="chip" href="projects.html">DNS</a></li>
+    </ul>
+  </section>
+
+  <section class="band">
+    <div class="container band__inner reveal">
+      <div>
+        <h2>Have a lab problem worth comparing notes on?</h2>
+        <p>I am glad to talk through a network diagram, a Linux service, or a small web tool.</p>
+      </div>
+      <a class="btn" href="contact.html">Contact Allan</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer__grid">
+    <div>
+      <a class="logo" href="index.html"><span class="logo__mark" aria-hidden="true">AK</span><span class="logo__name">Allan Kuznetsov</span></a>
+      <p class="muted" style="margin-top:0.8rem">IT student at Tallinn University of Technology. Networks, Linux, and practical web tools.</p>
+    </div>
+    <div>
+      <h2 class="footer__title">Explore</h2>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div>
+      <h2 class="footer__title">On this site</h2>
+      <a href="about.html#education">Studies</a>
+      <a href="about.html#skills">Skills</a>
+      <a href="projects.html">Lab projects</a>
+      <a href="contact.html#form">Write a note</a>
+    </div>
+    <div>
+      <h2 class="footer__title">Place</h2>
+      <p>Tallinn, Estonia</p>
+      <p><a href="https://taltech.ee/en" target="_blank" rel="noopener noreferrer">TalTech</a></p>
+      <p>© <span id="year">2026</span> Allan Kuznetsov</p>
+    </div>
+  </div>
+  <div class="container footer__base">
+    <p>Design rebuilt from the <a href="https://templatemo.com/tm-619-axis-industrial" target="_blank" rel="noopener noreferrer">TemplateMo Axis Industrial</a> template into this personal portfolio.</p>
+  </div>
+</footer>
+
+<button class="back-top" id="backToTop" type="button">Top</button>
+<script src="scripts/main.js"></script>
+<script src="scripts/home.js"></script>
+</body>
+</html>
